@@ -1,6 +1,7 @@
 # SymPy-Calculate
 
-A third-party DeepSeek Harness agent preset based on `minimal`. It adds
+A third-party DeepSeek Harness preset that preconfigures the SymPy
+environment, saving exploration tokens. It is based on `minimal` and adds
 `sympy_calculate`, an unsandboxed per-call Python runner for a local SymPy
 checkout.
 
