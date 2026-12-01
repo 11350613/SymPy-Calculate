@@ -16,7 +16,8 @@ const MAX_OUTPUT_CHARS = 2_000_000
 
 const DESCRIPTION = [
   'Run a complete Python script with the local SymPy development checkout.',
-  'Each call starts a fresh Python process, so nothing persists between calls.',
+  'Each call starts a fresh Python process; no interpreter state persists between calls.',
+  'Scripts run unsandboxed with the current user permissions and can change the system.',
   'Prefer this tool over bash for SymPy computations.',
 ].join('\n')
 
