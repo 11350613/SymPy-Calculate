@@ -1,6 +1,7 @@
 # SymPy-Calculate
 
-A third-party DeepSeek Harness agent preset based on `minimal`. It adds
+A third-party DeepSeek Harness preset that preconfigures the SymPy
+environment, saving exploration tokens. It is based on `minimal` and adds
 `sympy_calculate`, an unsandboxed per-call Python runner for a local SymPy
 checkout.
 
@@ -35,7 +36,7 @@ the `agent-preset-registry` service the preset needs. A custom profile can
 use the preset if that profile provides the service as well.
 
 The easiest way is from the Web UI: go to **Plugins → Add plugin**, enter
-`@e_11350613/dsh-sympy-calculate@1.0.6`, choose **Custom address** under
+`@e_11350613/dsh-sympy-calculate@1.0.7`, choose **Custom address** under
 **Registry**, and enter `https://registry.npmjs.org/`. Then select **Install**.
 No GitHub URL or SSH key is needed.
 
@@ -48,7 +49,7 @@ the `npx --yes @deepseek-ai/dsh@0.2.1-rc.2` prefix with `dsh`.
 
 ```sh
 npx --yes @deepseek-ai/dsh@0.2.1-rc.2 plugin --profile web add \
-  @e_11350613/dsh-sympy-calculate@1.0.6
+  @e_11350613/dsh-sympy-calculate@1.0.7
 ```
 
 <details>
@@ -58,21 +59,21 @@ HTTPS tarball, if you prefer to install directly from GitHub:
 
 ```sh
 npx --yes @deepseek-ai/dsh@0.2.1-rc.2 plugin --profile web add \
-  https://codeload.github.com/11350613/SymPy-Calculate/tar.gz/v1.0.6
+  https://codeload.github.com/11350613/SymPy-Calculate/tar.gz/v1.0.7
 ```
 
 Git shorthand, when GitHub SSH access is already configured:
 
 ```sh
 npx --yes @deepseek-ai/dsh@0.2.1-rc.2 plugin --profile web add \
-  github:11350613/SymPy-Calculate#v1.0.6
+  github:11350613/SymPy-Calculate#v1.0.7
 ```
 
 From a DeepSeek Harness source checkout, use `pnpm dsh`:
 
 ```sh
 pnpm dsh plugin --profile web add \
-  @e_11350613/dsh-sympy-calculate@1.0.6
+  @e_11350613/dsh-sympy-calculate@1.0.7
 ```
 
 </details>
@@ -118,8 +119,8 @@ sqrt(2)*pi/2
 
 ## Tested on
 
-- SymPy-Calculate release: `v1.0.6`
-- npm package: `@e_11350613/dsh-sympy-calculate@1.0.6`
+- SymPy-Calculate release: `v1.0.7`
+- npm package: `@e_11350613/dsh-sympy-calculate@1.0.7`
 - Ubuntu 24.04.4 LTS
 - Node.js `v22.23.2`
 - pnpm `11.24.0`
