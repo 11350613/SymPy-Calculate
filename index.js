@@ -27,8 +27,9 @@ function checkoutRoot() {
 }
 
 function interpreter(root) {
+  const configured = process.env.SYMPY_PYTHON?.trim()
   const candidates = [
-    process.env.SYMPY_PYTHON,
+    configured,
     join(root, 'venv', 'bin', 'python'),
     join(root, 'venv', 'bin', 'python3'),
   ]
