@@ -4,7 +4,7 @@
       config:
         id: sympy-calculate
         name: SymPy Calculate
-        description: The current minimal plane plus sympy_calculate, a stateless runner for a local SymPy development checkout.
+        description: The current minimal plane plus sympy_calculate, an unsandboxed per-call Python runner for a local SymPy checkout.
         order: 5
         plugins:
           - id: persona

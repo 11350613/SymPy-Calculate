@@ -1,7 +1,7 @@
 {
   "name": "@e_11350613/dsh-sympy-calculate",
   "version": "1.0.6",
-  "description": "A third-party DeepSeek Harness agent preset based on minimal. It adds one stateless tool, sympy_calculate, which runs a complete Python script in a fresh process against a local SymPy development checkout.",
+  "description": "A third-party DeepSeek Harness agent preset based on minimal. It adds an unsandboxed per-call Python runner, sympy_calculate, for a local SymPy checkout.",
   "keywords": [
     "deepseek-harness",
     "dsh",
