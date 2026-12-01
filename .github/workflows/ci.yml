@@ -23,5 +23,8 @@ jobs:
       - name: Check syntax
         run: node --check index.js
 
+      - name: Run regression tests
+        run: npm test
+
       - name: Check npm package contents
         run: npm pack --dry-run
