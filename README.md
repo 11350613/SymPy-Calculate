@@ -10,7 +10,7 @@ checkout.
 
 ## Highlights
 
-- Each call is bounded by a 120-second timeout; stdout and stderr are each capped at 2,000,000 characters.
+- Each call is bounded by a 120-second timeout; stdout and stderr are each capped at 2,000 characters.
 
 ## Set up SymPy
 

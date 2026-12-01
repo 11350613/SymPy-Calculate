@@ -12,7 +12,7 @@ export const inject = ['tools']
 const TIMEOUT_MS = 120_000
 
 // In-process guard against runaway output; oversized model-facing results spill on their own.
-const MAX_OUTPUT_CHARS = 2_000_000
+const MAX_OUTPUT_CHARS = 2_000
 
 const DESCRIPTION = [
   'Run a complete Python script with the local SymPy development checkout.',
