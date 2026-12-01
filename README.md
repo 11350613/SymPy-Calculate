@@ -20,6 +20,7 @@ The tool defaults to `~/sympy-dev/sympy` and its `venv`:
 sudo apt install -y python3-venv
 mkdir -p ~/sympy-dev
 git clone https://github.com/sympy/sympy.git ~/sympy-dev/sympy
+git -C ~/sympy-dev/sympy checkout eb51b9b1eb2d98b7bdedc440bb4944b95f96d1de
 python3 -m venv ~/sympy-dev/sympy/venv
 ~/sympy-dev/sympy/venv/bin/python -m pip install -e ~/sympy-dev/sympy
 ```
