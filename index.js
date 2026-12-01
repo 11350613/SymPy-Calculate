@@ -27,8 +27,9 @@ function checkoutRoot() {
 }
 
 function interpreter(root) {
+  const configured = process.env.SYMPY_PYTHON?.trim()
   const candidates = [
-    process.env.SYMPY_PYTHON,
+    configured,
     join(root, 'venv', 'bin', 'python'),
     join(root, 'venv', 'bin', 'python3'),
   ]
@@ -41,12 +42,13 @@ function capture(stream) {
   stream.setEncoding('utf8')
   stream.on('data', (chunk) => {
     if (sink.truncated) return
+    const text = sink.text === '' ? chunk.trimStart() : chunk
     const room = MAX_OUTPUT_CHARS - sink.text.length
-    if (chunk.length > room) {
-      sink.text += chunk.slice(0, room)
+    if (text.length > room) {
+      sink.text += text.slice(0, room)
       sink.truncated = true
     } else {
-      sink.text += chunk
+      sink.text += text
     }
   })
   return sink

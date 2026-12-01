@@ -31,6 +31,9 @@
     "cordis.patch.yml",
     "THIRD_PARTY_NOTICES.md"
   ],
+  "scripts": {
+    "test": "node --test"
+  },
   "engines": {
     "dsh": ">=0.2.0 <0.3.0"
   },
